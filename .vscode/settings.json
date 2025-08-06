@@ -1,0 +1,9 @@
+{
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && \"C:\\Users\\musta\\Downloads\\winlibs-x86_64-posix-seh-gcc-14.1.0-llvm-18.1.8-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe\" -fdiagnostics-color=always -g \"$fileName\" -o \"$fileNameWithoutExt.exe\" -DSFML_STATIC -I \"C:\\Users\\musta\\Downloads\\SFML-3.0.0\\include\" -L \"C:\\Users\\musta\\Downloads\\SFML-3.0.0\\lib\" -lsfml-graphics-s-d -lsfml-window-s-d -lsfml-system-s-d -lfreetype -lopengl32 -lwinmm -lgdi32 && \"$dir$fileNameWithoutExt.exe\""
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.preserveFocus": false,
+    "code-runner.clearPreviousOutput": true
+}

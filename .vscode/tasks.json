@@ -1,0 +1,40 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "C/C++: g++.exe build SFML 3 project",
+			"command": "C:\\Users\\musta\\Downloads\\winlibs-x86_64-posix-seh-gcc-14.1.0-llvm-18.1.8-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe",
+				"-DSFML_STATIC",
+				"-I",
+				"C:\\Users\\musta\\Downloads\\SFML-3.0.0\\include",
+				"-L",
+				"C:\\Users\\musta\\Downloads\\SFML-3.0.0\\lib",
+				"-lsfml-graphics-s-d",
+				"-lsfml-window-s-d",
+				"-lsfml-system-s-d",
+				"-lfreetype",
+				"-lopengl32",
+				"-lwinmm",
+				"-lgdi32"
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "compiler: g++.exe with SFML 3 for MinGW"
+		}
+	]
+}
